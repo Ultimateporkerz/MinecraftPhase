@@ -9,3 +9,5 @@ config/voicechat/username-cache.json
 config/voicechat/player-volumes.properties
 
 config/betterdiscs/audio_cache/
+
+Publish-MinecraftPhase.ps1

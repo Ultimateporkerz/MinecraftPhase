@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "Publish-MinecraftPhase.ps1"
-hash = "56adff7efcb421a676ad9082162b7aadeab0e4bc5a88312342bd1980394fbc2a"
-
-[[files]]
 file = "config/.toolswap"
 hash = "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
 
