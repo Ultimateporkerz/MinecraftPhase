@@ -7,3 +7,5 @@ config/xaero/
 config/jei/world/
 config/voicechat/username-cache.json
 config/voicechat/player-volumes.properties
+
+config/betterdiscs/audio_cache/
