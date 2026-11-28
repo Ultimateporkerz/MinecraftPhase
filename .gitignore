@@ -7,9 +7,9 @@ config/xaero/
 config/jei/world/
 config/voicechat/username-cache.json
 config/voicechat/player-volumes.properties
-config\packetfixer.properties
+config/packetfixer.properties
 
 config/betterdiscs/audio_cache/
-config\sodium-options.json
+config/sodium-options.json
 
 Publish-MinecraftPhase.ps1
