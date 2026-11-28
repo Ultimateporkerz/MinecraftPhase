@@ -58,7 +58,7 @@ metafile = true
 
 [[files]]
 file = "mods/automatic-tool-swap.pw.toml"
-hash = "2ab2402ca9faa13e6380baae7ba9c12cbe77472010ac6c685978d14658c8f88a"
+hash = "971948e5ddc3f9bc4049230e90536ef99f6740c395d0a803ec1cbdca3f4b2b9d"
 metafile = true
 
 [[files]]
@@ -352,7 +352,7 @@ metafile = true
 
 [[files]]
 file = "mods/free-cam.pw.toml"
-hash = "1ec51dc8dad86f92dc52372f4491ce641b99a6ed018306b293b9cf17c3c65c6a"
+hash = "aade2ad6e6bc85bfb2a5b5ea9e9de05f16c6aa93af2b01d7e2258fc5df7c31b6"
 metafile = true
 
 [[files]]
@@ -382,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/hold-my-items-reforged.pw.toml"
-hash = "43397120e749c71741bce7401283f4b93e4d4935f039c7e9036c8172940ed685"
+hash = "17c9b4f59a999dfb62bfb9b9df55062261bbbfe030b3cd1848d4ecd4f6c7dab5"
 metafile = true
 
 [[files]]
@@ -487,7 +487,7 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
+hash = "d71286a1971e87cc1c3bea43610799ffcb464e4b39d8792da558e892a4866021"
 metafile = true
 
 [[files]]
@@ -497,7 +497,7 @@ metafile = true
 
 [[files]]
 file = "mods/neoauth.pw.toml"
-hash = "a239dad7b1e3d75160fd0bc167c294dc96781b5d715ea658e5d954e12316d5c6"
+hash = "1b043de07be0d53768d063bcf69376d7061632fe7dca864f5bb6202569f45f70"
 metafile = true
 
 [[files]]
