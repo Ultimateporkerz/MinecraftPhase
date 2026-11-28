@@ -3,6 +3,5 @@ config/betterdiscs/audio_cache/
 
 Publish-MinecraftPhase.ps1
 
-/config/
-
-/config/
+/config/*
+!/config/fancymenu/
