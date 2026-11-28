@@ -13,3 +13,5 @@ config/betterdiscs/audio_cache/
 config/sodium-options.json
 
 Publish-MinecraftPhase.ps1
+
+/config/
