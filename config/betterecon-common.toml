@@ -1,0 +1,22 @@
+#Debugging
+[Development]
+	#Should debugging be enabled?
+	enableDebugging = false
+
+#Currency Settings
+[Currency]
+	#How much currency should players start with?
+	# Default: 50
+	# Range: > 0
+	"Starting Amount:" = 50
+	#What is the name of your currency?
+	currencyName = "Dollars"
+	#What should the Currency symbol be?
+	currencySymbol = "$"
+
+#General Settings
+[General]
+	#Should the player be told that currency was added to their account upon joining for the first time?
+	currencyMessage = true
+	#Should the data on whether or not players have been given their first time check be reset on next server start? ( THIS WILL RESET ALL PLAYERS BANK ACCOUNTS )
+	resetCurrencyMessage = false

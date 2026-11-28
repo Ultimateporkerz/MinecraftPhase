@@ -1,0 +1,13 @@
+name = "Alex's Caves - Alphabet"
+filename = "Alex's Caves - Alphabet.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b3fbff8a0b39da2ecd034ef2377b3884223207ee"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7409989
+project-id = 1419299

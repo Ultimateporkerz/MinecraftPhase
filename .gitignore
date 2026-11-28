@@ -1,0 +1,9 @@
+servers.dat
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+config/xaero/
+config/jei/world/
+config/voicechat/username-cache.json
+config/voicechat/player-volumes.properties

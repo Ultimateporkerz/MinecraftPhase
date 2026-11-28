@@ -1,0 +1,13 @@
+name = "Talking Colonists (Minecolonies Addon)"
+filename = "mc_talking-1.7.1-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8e74263736dafd29b147e679afde22feac06930b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8489862
+project-id = 1269918

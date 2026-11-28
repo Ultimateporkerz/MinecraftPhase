@@ -1,0 +1,13 @@
+name = "Hold My Items - Reforged"
+filename = "holdmyitemsnf-2.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4cb19a181adf872ee7751e12a58f68c71f30426c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9425604
+project-id = 1246920

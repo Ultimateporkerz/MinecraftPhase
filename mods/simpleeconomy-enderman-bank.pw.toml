@@ -1,0 +1,13 @@
+name = "SimpleEconomy - Enderman Bank"
+filename = "betterecon-1.2.3+1.21.1+NEOFORGE.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d440dfdd6f24033e4fd9bbdecd7b9866febb878a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7651627
+project-id = 1286328

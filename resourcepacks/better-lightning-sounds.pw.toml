@@ -1,0 +1,13 @@
+name = "Better Lightning Sounds"
+filename = "Better Lightning Sounds.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "07c433138d10614d5433e328e690731a579bbe0f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7646087
+project-id = 1465937

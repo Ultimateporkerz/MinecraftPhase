@@ -1,0 +1,13 @@
+name = "AmbientSound6 Sounds Pack"
+filename = "§6AmbientSoundsR8.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0517c424ccf27b4de2760ba2ee06b1ac03b51729"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8117927
+project-id = 1153791

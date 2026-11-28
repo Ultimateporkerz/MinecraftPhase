@@ -1,0 +1,13 @@
+name = "Respawn Token"
+filename = "resptoken-v1.3.4+1.21.1+NEOFORGE.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "166ddcac59c3dc5fbb1cc971c8d62f4f52807a38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8246282
+project-id = 1216688

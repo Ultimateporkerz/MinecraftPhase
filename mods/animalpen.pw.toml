@@ -1,0 +1,13 @@
+name = "Animal Pen"
+filename = "animalpen-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9893195ffb8a81f4229885eccdcfcac11ab124bb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8449842
+project-id = 1409534

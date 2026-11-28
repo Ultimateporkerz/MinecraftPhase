@@ -1,0 +1,47 @@
+#Settings
+["Mod Settings"]
+	#How long should the launch timer be? (Default 10sec - Max 3min (180sec)
+	# Default: 10
+	# Range: 0 ~ 180
+	LaunchTimer = 10
+	#The height at which the player & rocket get teleported to the planet while launching. (Default Y-Level is 400
+	# Default: 400
+	# Range: 0 ~ 1200
+	TeleportHeight = 400
+	#The height at which the player & rocket get teleported to the planet while launching in ISS dimension. (Default Y-Level is 220
+	# Default: 220
+	# Range: 0 ~ 1200
+	issTeleportHeight = 220
+	#When descending to a planet, should the rocket explode if velocity is too high? (Default true)
+	enableImpactExplosion = true
+	#Should the rocket destroy blocks on impact? (Default true)
+	enableRocketGriefing = true
+
+["Player Settings"]
+	#How much damage per tick the player should take without a spacesuit (Default 2 (1 heart per-tick)
+	# Default: 2
+	# Range: > 0
+	suffocationDamage = 2
+
+["Room Detection Settings"]
+	#The max room size for the Oxygen Generator to support (super high values can/probably will cause lag) (Default 2000)
+	# Default: 2000
+	# Range: 0 ~ 100000
+	maxRoomSize = 2000
+	#How far from the oxygen generator should it search for a solid block? (this begins the room detection || super high values can/probably will cause lag) (Default 48)
+	# Default: 48
+	# Range: 8 ~ 1000000
+	searchDistance = 48
+
+["ISS Launchpad Detection Settings"]
+	#The search distance from the ISS PlayerSpawn cords (these are used during ISS generation) to find a Launchpad to land at! (Only change if rocket is unable to find Launchpad || Default 128
+	# Default: 128
+	# Range: 32 ~ 1000000
+	ISSSearchDistance = 128
+
+#Development
+[Development]
+	#Should debugging be enabled? (Default false) -  Used in ModDevelopment
+	enableGeneralDebugging = false
+	#Should debugging for Room Detection be enabled? (Default false) -  Used in ModDevelopment
+	enableRoomDetectionDebugging = false

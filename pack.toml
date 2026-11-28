@@ -1,0 +1,11 @@
+name = "MinecraftPhase"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "72a67fc485650fd2cb504ce6040ff09527e90bcea4ec2b93816493b6b7a40c22"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.248"

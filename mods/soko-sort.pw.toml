@@ -1,0 +1,13 @@
+name = "Soko Sort – Storage Automation & Item Sorting"
+filename = "sokosort-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9bb9f67508d0ae481520e06987a12d0d345fd314"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8050926
+project-id = 1337595

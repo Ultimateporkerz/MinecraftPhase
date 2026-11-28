@@ -1,0 +1,8 @@
+#Client Audio Settings
+[general]
+	#Should Youtube Audio files be sent to client? (default true)
+	#Warning: Disabling this will opt your client out from receiving custom audio!
+	sendAudioFilesYT = true
+	#Should Local Audio files be sent to client? (default true)
+	#Warning: Disabling this will opt your client out from receiving custom audio!
+	sendAudioFilesLocal = true

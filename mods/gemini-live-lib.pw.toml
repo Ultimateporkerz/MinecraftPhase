@@ -1,0 +1,13 @@
+name = "Gemini Live Library"
+filename = "gemini_live_lib-2.4.1-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "014dc993d6072b1f02c9cc33618fe2956206dacc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8833680
+project-id = 1293101
