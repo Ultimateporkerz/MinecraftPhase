@@ -102,15 +102,15 @@ hash = "0316e7f5a12cd13488a811535385e940ba29cebe96667740aa9a25c620659dbc"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu_christmas.txt"
-hash = "8eeddf59a3494f054937a95e9b99e4e03e46114ef69e784fc51cfcd06851a47c"
+hash = "077e88fa75ec9ab51150668935c6336c8405b6a9f99336d38e5e5acecb5368e0"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu_halloween.txt"
-hash = "3843db9aaadf22e1920b4b7758516cb8725e34dde759a23402dd9f18c99f1464"
+hash = "a0f59c513c48fa8215fb4ba6f182e63a74deaf3afc40f20180f05a07e0717da8"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_multi_christmas.txt"
-hash = "ac1a4cdf468dd98a5e2f6cd64cf9af1dcdad414032d46dd754a95ebaa7d0e9ee"
+hash = "cc024637074fe7519f8ab3a77a4bac1a1824be9793bfac01ec3e2c112a9df664"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_multi_halloween.txt"
@@ -142,7 +142,7 @@ hash = "1420755b0af418ad6f18afd87a101d0534639af0b43e0970187b3367c7cd1528"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
-hash = "9678caf7c87861f3d914182822c6b6339eec0f5704a3683b82db9bc00c4183fd"
+hash = "4e267afad5b394d1b6b6bc74b17ce0d7795f944d7bd3921b1b2e3246b651a2e2"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
