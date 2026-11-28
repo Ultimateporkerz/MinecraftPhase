@@ -94,7 +94,7 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "9ae04a0e857f76acfe6257b148b81b77a131fcf2435237c0506155ded69fabef"
+hash = "c53e38b3e1218e22ede30a17f6b3e151a913940468a047e0e52acbce6feb07ad"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu.txt"
@@ -102,23 +102,47 @@ hash = "0316e7f5a12cd13488a811535385e940ba29cebe96667740aa9a25c620659dbc"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu_christmas.txt"
-hash = "682bbcf6cb99e8fd01fb331aba9c2a802522902e657c7b9f0d7fa4fdb59ce033"
+hash = "8eeddf59a3494f054937a95e9b99e4e03e46114ef69e784fc51cfcd06851a47c"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu_halloween.txt"
-hash = "6020ced09bd0e52358f863dc9ca15092a33b0f49e1631b699ddfffd9d4e791dc"
+hash = "3843db9aaadf22e1920b4b7758516cb8725e34dde759a23402dd9f18c99f1464"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_multi_christmas.txt"
-hash = "9e1e95373a2fdf21be74e692fb49f6e08676e9838bbe9d1e428f6994a8030ac7"
+hash = "ac1a4cdf468dd98a5e2f6cd64cf9af1dcdad414032d46dd754a95ebaa7d0e9ee"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_multi_halloween.txt"
-hash = "d2144e5fb0e53168b596142de70c6ccbc81c76202abab4de125a5fdb71592ac6"
+hash = "c20dba168fece43e9f343882c30d9879eaaed6451eb735e52693a19302000450"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_options-christmas.txt"
+hash = "01253a00177832186dfc1f2a611a7b5c04ca399228e02665fefbdf3ab60df319"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_options-halloween.txt"
+hash = "655d680fab2b799766af9aac4d429264d750acd297b93184c6dab918ba3b91fe"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_sp-christmas.txt"
+hash = "7e918f836545df181b7e557e04035dd9fb505f39efbae37c6955d4caa5973ead"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_sp-halloween.txt"
+hash = "1ef59729d14b75cc87b442c60ea0c9e0230a3c0d7a5d97fbf055e35c0e15e8e9"
+
+[[files]]
+file = "config/fancymenu/customization/net.neoforged.neoforge.client.gui.modlistscreen_layout.txt"
+hash = "c420cb78887a74623b1b648cf78deb9262937b81f6a0eba6a7eac42602c494ff"
+
+[[files]]
+file = "config/fancymenu/customization/net.neoforged.neoforge.client.gui.modlistscreen_layout_1.txt"
+hash = "1420755b0af418ad6f18afd87a101d0534639af0b43e0970187b3367c7cd1528"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
-hash = "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
+hash = "9678caf7c87861f3d914182822c6b6339eec0f5704a3683b82db9bc00c4183fd"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
