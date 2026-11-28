@@ -1,13 +1,13 @@
 name = "Create: Coasters Simulated"
-filename = "simulatedcoasters-0.1.5.jar"
+filename = "simulatedcoasters-0.1.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4d3381b781a1129f793358b8ae13e0abcd2e655b"
+hash = "55a002c63a1b053daf6b1882a3970af5c8c49006"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8655742
+file-id = 8586851
 project-id = 1601871

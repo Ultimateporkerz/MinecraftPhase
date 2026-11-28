@@ -2789,6 +2789,18 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
+  "chromeware:military_immunosuppressant": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "chromeware:standard_immunosuppressant": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "chromeware:surgery_chair": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
   "citadel:lectern": {
     "maxWaterDepth": 45,
     "implosionChance": 0.3497237
@@ -2802,10 +2814,6 @@
     "implosionChance": 0.39013878
   },
   "coastersengineered:linear_motor_controller": {
-    "maxWaterDepth": 64,
-    "implosionChance": 0.39013878
-  },
-  "coastersengineered:splashdown_scoop": {
     "maxWaterDepth": 64,
     "implosionChance": 0.39013878
   },
@@ -14573,6 +14581,42 @@
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
   },
+  "let_it_walk:climbing_foot": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:jet_foot": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:jet_mount": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:klaxium_casing": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:leg_foot": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:leg_hinge": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:leg_swivel": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:pilot_controls": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
+  "let_it_walk:walker_core": {
+    "maxWaterDepth": 81,
+    "implosionChance": 0.28040898
+  },
   "linearbearing:andesite_lamp": {
     "maxWaterDepth": 24,
     "implosionChance": 0.57546896
@@ -22596,6 +22640,14 @@
   "struts:girder_strut_structure": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
+  },
+  "tentaworks:copper_tentacle_rig": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "tentaworks:netherite_tentacle_rig": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
   },
   "tfmg:accumulator": {
     "maxWaterDepth": 85,

@@ -493,6 +493,14 @@ file = "config/bountiful/bountiful.json"
 hash = "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0"
 
 [[files]]
+file = "config/chromeware-client.toml"
+hash = "0721cd9243a30636478b56c67d6918c5074e718abf418bf2baccabe101c9c710"
+
+[[files]]
+file = "config/chromeware-hud.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
 file = "config/citadel-common.toml"
 hash = "6cade6912a3873af0b297eb2da7ffa4bf5bac23f5ccfe9511aea9f5755745758"
 
@@ -657,6 +665,10 @@ file = "config/curios-server.toml"
 hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
+file = "config/cwb.json"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+
+[[files]]
 file = "config/displaydelight-common.toml"
 hash = "58c63990560d0b0b3dd437c481f32765aa20e3dca80f20faa7ebf021aba19b5c"
 
@@ -809,6 +821,14 @@ file = "config/jei/client/default/jei-mod-id-format.ini"
 hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "0e60dec0d44edbd246a23ffaa3ee14a977721c4eaf881c32c85d7f832ab223bf"
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "5edd2303226ac10d0d9abacb1fcc04f50257fa362c421b529197b5cef68af34d"
+
+[[files]]
 file = "config/jei/client/jei-client.ini"
 hash = "effacd280cba6d9d6841ceec34c301571b58e11dc5570658aff084854e2a8cf2"
 
@@ -863,6 +883,10 @@ hash = "6578bc417fc04cc6e57b330bf139a6d48ab5fc9de95638ae283f14975178ac3d"
 [[files]]
 file = "config/kiwi-common.yaml"
 hash = "202b5a7ab19c1cfff344bd6546be24f8c10a3e92632551ca83ab636016e9d72f"
+
+[[files]]
+file = "config/let_it_walk-client.toml"
+hash = "d9c3866a3670a1052eb3a7a263765c762fcca6a768279787169ae83666996de0"
 
 [[files]]
 file = "config/lootr-client.toml"
@@ -986,7 +1010,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+hash = "ef3242a314c4311b64b88ce016acea790d42a35f7c81f0a02934841e64efcda1"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
@@ -1030,7 +1054,11 @@ hash = "52289b88d7f9891b47ac21551fef6481345d5e695ddbf348f0a9f3304bf136cc"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "88af8a87467b1d9445700c35bfda833b3e44b2c4ef23914b07d21216f8e5996d"
+hash = "a8e7fd2640e345a5757a5391413509433100bc270c609758371d9994a2902ce4"
+
+[[files]]
+file = "config/tentaworks-client.toml"
+hash = "b368e9ff19528052a7fcd305388a75a15c34e9eb48f8d184075faa7d62bed74c"
 
 [[files]]
 file = "config/tfmg-common.toml"
@@ -1243,12 +1271,12 @@ metafile = true
 
 [[files]]
 file = "mods/coasters-engineered.pw.toml"
-hash = "2642b49eea88ae6bfb61e27fe6762082c2fac94819f5e1c05767d2622399dbfe"
+hash = "80f0aba7be9f5aaa6f6fe9884ef52092436e6f25addd8167e2f84a85b4a3e3b1"
 metafile = true
 
 [[files]]
 file = "mods/coasters-simulated-track-styles.pw.toml"
-hash = "d85b3c0d75600411102bbab951f794ddeabacdd813c13cfe2c1efe7c9c19f2f0"
+hash = "c4f72c052780e012157502ff4096bcc3c7353bdadc1a6c89a088205546d94130"
 metafile = true
 
 [[files]]
@@ -1298,7 +1326,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-coasters-simulated.pw.toml"
-hash = "792656064c1a91d6d5ec6add1e707c3c99b20668be099e836d6adff4703f43ae"
+hash = "cc99d5d40bce58b4b3649786d6f16e4da281be9508f652005dc3cfa656a003cf"
 metafile = true
 
 [[files]]
@@ -1354,6 +1382,11 @@ metafile = true
 [[files]]
 file = "mods/create-misc-and-things.pw.toml"
 hash = "d327df3f6a94994d53cd6095cb8e0af813cab6e31ba49bc5f048ebfdd42d4b6e"
+metafile = true
+
+[[files]]
+file = "mods/create-octo-arms.pw.toml"
+hash = "0d8043e03c53519e660927e2536993f5857e38cefbdcb1b0355e5bde23d8ccc2"
 metafile = true
 
 [[files]]
@@ -1417,6 +1450,11 @@ hash = "6b6683fd8ec53d10d4fbef3b3d53922a1aaa8ef4d2e4b52bb819dc451f5d6b3d"
 metafile = true
 
 [[files]]
+file = "mods/cyberpunk2077-mod.pw.toml"
+hash = "46bef8822ae2ac0207382f14d02d3e797580e9dfd98cfb0b1cb77ed5bffacb2c"
+metafile = true
+
+[[files]]
 file = "mods/display-delight.pw.toml"
 hash = "4bf529c0b36ea0e8e01dc12e80f69a703948d28f7587460526ff0a1330f9e891"
 metafile = true
@@ -1463,7 +1501,7 @@ metafile = true
 
 [[files]]
 file = "mods/farsight.pw.toml"
-hash = "a333cfa1d0575ede595c65808564e67ad267196e9609f32a3276e9d134d44ce8"
+hash = "a8ac7918da7fae93a8c4f554c1367a00849782f734d165dc8e49670aa036a516"
 metafile = true
 
 [[files]]
@@ -1559,6 +1597,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
+metafile = true
+
+[[files]]
+file = "mods/let-it-walk.pw.toml"
+hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
 metafile = true
 
 [[files]]
