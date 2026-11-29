@@ -45,6 +45,34 @@ file = "config/fancymenu/assets/christmas/christmas.wav"
 hash = "7efcc140e0710fbe6c94f322fbade21843d29f77ef176c6144b323212299beee"
 
 [[files]]
+file = "config/fancymenu/assets/default/button/button.png"
+hash = "c9c3c0669ff33827531dc3f099d0ff5fbb6cbfedc1f0499527ce17763b162be8"
+
+[[files]]
+file = "config/fancymenu/assets/default/button/buttonhovered.png"
+hash = "e1ac7500875311287115f34391cf4c7541d7972cadc0516505026651bcac6753"
+
+[[files]]
+file = "config/fancymenu/assets/default/button/buttonmedium.png"
+hash = "d67b1269f3f7737fb0bedf886f1cd9a0d6a6d2cc2431b2fa5f7113e3760696bf"
+
+[[files]]
+file = "config/fancymenu/assets/default/button/buttonmediumhovered.png"
+hash = "9b729e2f4103a71db472fc4341c8024844b4ba399fa11ebc540f5a6d21f734b9"
+
+[[files]]
+file = "config/fancymenu/assets/default/button/buttonsmall.png"
+hash = "fc7cd0502c3249fe9615c9d6d7b838cd0087f001391b020fc8fa0625a4b70031"
+
+[[files]]
+file = "config/fancymenu/assets/default/button/buttonsmallhovered.png"
+hash = "962344bfd6af01db9353c6f20dd4e36189d07e00a87cdca7046df656405505df"
+
+[[files]]
+file = "config/fancymenu/assets/default/original.png"
+hash = "e10d5cec20676527ae25aa29ea76d600032d6d5ffe16be97c1f1f2bf6688f37d"
+
+[[files]]
 file = "config/fancymenu/assets/halloween.png"
 hash = "7c4bb427dda38777cabd9376c4f1e5e67f30e6a210094576ffe7bfd69285a3bb"
 
@@ -85,6 +113,34 @@ file = "config/fancymenu/assets/original.png"
 hash = "e10d5cec20676527ae25aa29ea76d600032d6d5ffe16be97c1f1f2bf6688f37d"
 
 [[files]]
+file = "config/fancymenu/assets/valentines/button/buttommediumhovered.png"
+hash = "b00011ea7f5ef16089d88d332bc25750f62d6b143931a718bec2825fa82181bc"
+
+[[files]]
+file = "config/fancymenu/assets/valentines/button/button.png"
+hash = "d9a306afe7ea66ad565bc1bf26f7f4ff8323fb6c1b944702f7127cedd8ccdcc6"
+
+[[files]]
+file = "config/fancymenu/assets/valentines/button/buttonhovered.png"
+hash = "a07386590260b05803cffcd79597349f6763b6c878cd271193c92bd8d23a5f4b"
+
+[[files]]
+file = "config/fancymenu/assets/valentines/button/buttonmedium.png"
+hash = "014acabb53b8897a0a2587a5471ff992edf95b67d5cdf7f984444da31ce2ee0f"
+
+[[files]]
+file = "config/fancymenu/assets/valentines/button/buttonsmall.png"
+hash = "6fa1065f502c045296bdf82476d33c19739575d8669fe4b21f85413ecb46c719"
+
+[[files]]
+file = "config/fancymenu/assets/valentines/button/buttonsmallhovered.png"
+hash = "96f110e61d111e39fd48d6493e77b2a1137bb10bced772ab161b0ececa1e3e3e"
+
+[[files]]
+file = "config/fancymenu/assets/valentines/valentinesbg.png"
+hash = "b9e6c069ad2ce0db06507841c849ee1ee6c543ac332cdf7d1b97431ce17093a5"
+
+[[files]]
 file = "config/fancymenu/audio_element_controller_metas.json"
 hash = "f6969041a7f4714ebc150d51f5df982027a308212b2a5189377d05e1db538b28"
 
@@ -102,11 +158,35 @@ hash = "0316e7f5a12cd13488a811535385e940ba29cebe96667740aa9a25c620659dbc"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu_christmas.txt"
-hash = "077e88fa75ec9ab51150668935c6336c8405b6a9f99336d38e5e5acecb5368e0"
+hash = "e223744e58455c22161878c74253fc8ae2ac00e0b0cbdd164c752624be848771"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_menu_default.txt"
+hash = "89ce4413df08bce75ff999589b174736ca1fc42dc37c067d759835adbe9ec5d8"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_menu_halloween.txt"
-hash = "a0f59c513c48fa8215fb4ba6f182e63a74deaf3afc40f20180f05a07e0717da8"
+hash = "8375942e22f380a9fdc4ee96c35ca6eb29a25288d47af561b08e291a7a302cd8"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_menu_valentines.txt"
+hash = "e997486fb76ca29a2e79a8125ff50af2d58c11010dc3aff4b6b6b28a889305dd"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_multi-christmas.txt"
+hash = "39e16e9330f2be706231cd92dbef42d9a8cb30291fb2d2df43f2673498f493f5"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_multi-default.txt"
+hash = "9a00f8643ac0c174906286fcce487d20b358fd6b1fb452fd30866c207658ef34"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_multi-halloween.txt"
+hash = "fcc5da03b51e89e0a56f75375d9ac08cf0a5235cbaa6f803654a66e6e5d74ab0"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_multi-valentines.txt"
+hash = "480c54be132cea109506afabe79bc7999295e50633e2e8710ffba9be64f2efda"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_multi_christmas.txt"
@@ -118,19 +198,35 @@ hash = "c20dba168fece43e9f343882c30d9879eaaed6451eb735e52693a19302000450"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_options-christmas.txt"
-hash = "01253a00177832186dfc1f2a611a7b5c04ca399228e02665fefbdf3ab60df319"
+hash = "e55455594d8b7b14bbb7f7286b6d2477e49b1264e45ee6c2dfd61f9de0630896"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_options-default.txt"
+hash = "2b9b0ecd05ad5ff652bf4a4b540172c1993d1802e32ef9f883b589e92466c0a1"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_options-halloween.txt"
-hash = "655d680fab2b799766af9aac4d429264d750acd297b93184c6dab918ba3b91fe"
+hash = "67ff4eab494c078a6b07ad22638253007e64013624fc468d6523271c44273c51"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_options-valentines.txt"
+hash = "0991ec0f8b577bc3c7289c5197db7ca296cbfdb3ffc3e723cb64c8f62eac58db"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_sp-christmas.txt"
-hash = "7e918f836545df181b7e557e04035dd9fb505f39efbae37c6955d4caa5973ead"
+hash = "6e889271e720055222f530df9506c85a4f1b63d5b07a851d28d8e088c2f6d9b2"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_sp-default.txt"
+hash = "a775bdb403dcb619cb178987d4ed0e49cea293563da44f2f04c28f1e6cba7afb"
 
 [[files]]
 file = "config/fancymenu/customization/minecraft-phase_sp-halloween.txt"
-hash = "1ef59729d14b75cc87b442c60ea0c9e0230a3c0d7a5d97fbf055e35c0e15e8e9"
+hash = "37430aa749dbd5e2b4435a811236646d292fedb97b5d194c04711cd5bcb9640e"
+
+[[files]]
+file = "config/fancymenu/customization/minecraft-phase_sp-valentines.txt"
+hash = "3c75def5a0215c27407715c538839e8065a6c081a66db14fec99d4b5c024a320"
 
 [[files]]
 file = "config/fancymenu/customization/net.neoforged.neoforge.client.gui.modlistscreen_layout.txt"
@@ -142,7 +238,7 @@ hash = "1420755b0af418ad6f18afd87a101d0534639af0b43e0970187b3367c7cd1528"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
-hash = "4e267afad5b394d1b6b6bc74b17ce0d7795f944d7bd3921b1b2e3246b651a2e2"
+hash = "31cf841ee763c8521e59d458a18ba961bc75ed373f458782edfc04f3a940d278"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
@@ -150,7 +246,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "ef6089f8f644c6c75a274e81044630c174a8a119873904f0f77e2feef0c9ef8c"
+hash = "71f0f00c48e60246fc6cc69820701d1172ed8a9c5ae67d12f025a318882c7f5c"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -309,7 +405,7 @@ metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "42ffb6f5835250003da6ca3667ff751709ea295faee43b49c365b0f6c1e8f4d8"
+hash = "d5e7bc1be8ed79cedc4d611eaee0157a083848a87457d7beea3d59317120eba6"
 metafile = true
 
 [[files]]
