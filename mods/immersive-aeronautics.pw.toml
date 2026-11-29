@@ -1,0 +1,13 @@
+name = "Immersive Aeronautics - Immersive Portals +  Create: Aeronautics"
+filename = "Immersive-Aeronautics1.1.4-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fa6390f64e172d83116b04ce22f18d7359286084"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8586854
+project-id = 1629108

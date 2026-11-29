@@ -554,6 +554,11 @@ hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
+file = "mods/createloconautics.pw.toml"
+hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
+metafile = true
+
+[[files]]
 file = "mods/croptopia.pw.toml"
 hash = "f4a74eca4d76cbe003e7fd3832ae57a390177813dfb01f30944a2feed97d6bcf"
 metafile = true
@@ -686,6 +691,11 @@ metafile = true
 [[files]]
 file = "mods/hypertubes.pw.toml"
 hash = "081dd9f977b3403d045085d30ecdd0d7064b0042e6b055636c2f119ce8b86936"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aeronautics.pw.toml"
+hash = "c99d8d6e387662ac87dd389fdfe9d8cbb34f0fa92fe8d7b4a85bd9dc11cbb353"
 metafile = true
 
 [[files]]
@@ -884,7 +894,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "617ec6e9893d59905035a510fe336addd46a97b6fd28fad88b70713ebf8e69e3"
+hash = "c9291e44e1fd34eddbc1a2a9d69a90cb6c29d214abe4d3f282d9eaed62fa3416"
 metafile = true
 
 [[files]]
