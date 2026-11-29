@@ -460,7 +460,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-connected.pw.toml"
-hash = "3b1b6163af92aa709dbc1800f76654db759a6ae590a6dd1858509138e1a70d6c"
+hash = "2bea059b57066969f446e31815ba7f47af26aa167e043f0c6f0188b128a166f2"
 metafile = true
 
 [[files]]
@@ -520,7 +520,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "df11e99922d21336ecfbb0c8ffb6ed942c2f73e32658b39afd1c4edf6b5d0ab3"
+hash = "2d196bf2236b0699f519b443a3e99c5794d764228b047df7f06c90f51b80338f"
 metafile = true
 
 [[files]]
@@ -581,6 +581,11 @@ metafile = true
 [[files]]
 file = "mods/cyberpunk2077-mod.pw.toml"
 hash = "46bef8822ae2ac0207382f14d02d3e797580e9dfd98cfb0b1cb77ed5bffacb2c"
+metafile = true
+
+[[files]]
+file = "mods/dashpanels.pw.toml"
+hash = "98a3e5e767d9c3bff9754c76082a40cce70745005a18c0f2f0e9dbe13345287e"
 metafile = true
 
 [[files]]
@@ -745,7 +750,7 @@ metafile = true
 
 [[files]]
 file = "mods/let-it-walk.pw.toml"
-hash = "0bf08f8e608e27fcb8c7f198618e08e19dfa01602a892e8110ed04efeea23463"
+hash = "70a0eb5a18960b563c4dd96c9f6f1571c545065838bc0cae0caf933bdd1967e3"
 metafile = true
 
 [[files]]
